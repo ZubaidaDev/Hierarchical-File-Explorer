@@ -1,3 +1,9 @@
+/*
+ * Hierarchical File System Explorer
+ * Developed as part of the CSC301 Data Structures and Algorithms Course
+ * Abu Dhabi University
+ */
+
 package edu.csc301.fs;
 
 import java.util.ArrayList;
@@ -58,3 +64,4 @@ public class FolderNode extends AbstractTreeNode {
 		return getParent().getPath() + "/" + getName(); // Recursively build the full path
 	}
 }
+
