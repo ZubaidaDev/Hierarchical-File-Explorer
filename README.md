@@ -13,4 +13,4 @@ A terminal-based file system simulator developed as part of the **CSC301: Data S
 - **Java OOP**: Inheritance, Abstraction, and Encapsulation.
 - **Algorithms**: Recursion and Depth-First Traversal.
 
-*Note: Source code is maintained in a private repository for academic integrity.*
+
