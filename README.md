@@ -11,7 +11,7 @@ A terminal-based file system simulator developed as part of the **CSC301: Data S
 ## 📋 Requirements
 - **Java 22** (`javac` / `java`)
 
-## 💻 How to Run (terminal)
+## 💻 How to Run (Terminal)
 
 ### Compile
 From the project root (the folder that contains the `edu/` directory):
