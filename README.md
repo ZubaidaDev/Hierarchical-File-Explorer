@@ -7,6 +7,7 @@ A terminal-based file system simulator developed as part of the **CSC301: Data S
 - **Dynamic Navigation**: Supports movement between parent and child directories.
 - **Recursive Search**: Locates files and folders using recursive traversal.
 - **Tree Visualization**: Displays the hierarchy with level-based indentation.
+- **Extension-Based Search**: Locates files by extension using recursive traversal across the tree.
 
 ## 📋 Requirements
 - **Java 22** (`javac` / `java`)
