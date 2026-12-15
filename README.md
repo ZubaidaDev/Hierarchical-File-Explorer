@@ -32,7 +32,4 @@ java edu.csc301.fs.FileSystemApp
 ```
 
 ## Usage
-This is an **interactive console menu** program. Run it, then follow the on-screen prompts and enter the requested numbers/text in the terminal.
-
-## ⚠️ Notes
-- This repository is shared publicly as a portfolio/class-project reference. If you’re currently taking a similar course, please follow your course’s academic integrity policy.
+This is an **interactive console menu** program. Run it, then follow the on-screen prompts and enter the requested numbers/text in the terminal. o
