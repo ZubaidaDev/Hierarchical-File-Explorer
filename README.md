@@ -1,6 +1,6 @@
 # Hierarchical File Explorer (Java)
 
-A terminal-based file system simulator developed as part of the **CSC301: Data Structures and Algorithms** course at **Abu Dhabi University**. It models a hierarchical directory structure and supports interactive navigation and search.
+A terminal-based file system simulator. It models a hierarchical directory structure and supports interactive navigation and search.
 
 ## 🚀 Key Features
 - **N-ary Tree Implementation**: Represents a hierarchical directory structure using a custom tree.
